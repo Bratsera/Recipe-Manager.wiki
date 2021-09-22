@@ -16,17 +16,17 @@ Here you see only the recipes, that you created. Here you can edit existing reci
 ### Section New recipe (only logged in):
 Here you can create new recipes. Recipes have the following atrributes (* are required):
 
-> Share option
-> Name *
-> Category *
-> Picture (upload)
-> Description
-> Ingredients
-> Preparation instructions *
-> Variants
-     Here you can label your recipe wheter it´s with meat, vegetarian or vegan. 
-     You can also add a description if there are different variants of the recipe
-> Comment
+* Share option
+* Name *
+* Category *
+* Picture (upload)
+* Description
+* Ingredients
+* Preparation instructions *
+* Variants
+     * Here you can label your recipe wheter it´s with meat, vegetarian or vegan. 
+     * You can also add a description if there are different variants of the recipe
+* Comment
 
 
 ## Core feature: Shopping list
