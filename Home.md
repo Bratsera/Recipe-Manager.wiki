@@ -30,9 +30,9 @@ Here you can create new recipes. Recipes have the following atrributes (* are re
 
 
 ## Core feature: Shopping list
-In this component you can manage your own shopping list. 
-You can add and manage items, delete them or clear the whole list
-You can change the order by drag & drop.
-You can also print the whole list
-If you add a new item, the list checks for duplicates and adds them up.
-All Ingrediants of recipes can be added to your shopping list easily.
+* In this component you can manage your own shopping list. 
+* You can add and manage items, delete them or clear the whole list
+* You can change the order by drag & drop.
+* You can also print the whole list
+* If you add a new item, the list checks for duplicates and adds them up.
+* All Ingrediants of recipes can be added to your shopping list easily.
